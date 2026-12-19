@@ -1,0 +1,25 @@
+{
+  "seed": 7312026,
+  "periodo": [
+    "2026-06-01",
+    "2026-08-31"
+  ],
+  "file": {
+    "dati/clienti.csv": {
+      "record": 450,
+      "sha256": "1e64f759ed2e3193d08f30a2d37accdaafadf1c4e4989d30b1de5054d5b475dd"
+    },
+    "dati/fornitori.csv": {
+      "record": 320,
+      "sha256": "b0f0db464fe0b358417e065c6eb4c089c4f401edd93114b9ce96934239fde60c"
+    },
+    "dati/operatori.csv": {
+      "record": 340,
+      "sha256": "0d50d0a4a60ecef51bc4cdeb788fdb4e8ad6c675f78e680a6a63c7356f219eaa"
+    },
+    "dati/richieste.csv": {
+      "record": 600,
+      "sha256": "b9f42a951672b2233b2c965caf6fcc55c295997aa79f2d296fa4dd2c699f493d"
+    }
+  }
+}

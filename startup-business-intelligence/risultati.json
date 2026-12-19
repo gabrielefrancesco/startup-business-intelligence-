@@ -1,0 +1,538 @@
+{
+  "filtri": {
+    "inizio": "2026-06-01",
+    "fine": "2026-08-31",
+    "zona": "Tutte",
+    "categoria": "Tutte"
+  },
+  "kpi": {
+    "richieste": 600,
+    "incassi_euro": 54031.16,
+    "tempo_medio_min": 42.2,
+    "clienti_attivi": 331,
+    "clienti_ricorrenti": 185,
+    "quota_ricorrenti_pct": 55.89
+  },
+  "andamento": [
+    {
+      "data": "2026-06-01",
+      "richieste": 13
+    },
+    {
+      "data": "2026-06-02",
+      "richieste": 7
+    },
+    {
+      "data": "2026-06-03",
+      "richieste": 5
+    },
+    {
+      "data": "2026-06-04",
+      "richieste": 7
+    },
+    {
+      "data": "2026-06-05",
+      "richieste": 11
+    },
+    {
+      "data": "2026-06-06",
+      "richieste": 3
+    },
+    {
+      "data": "2026-06-07",
+      "richieste": 4
+    },
+    {
+      "data": "2026-06-08",
+      "richieste": 4
+    },
+    {
+      "data": "2026-06-09",
+      "richieste": 9
+    },
+    {
+      "data": "2026-06-10",
+      "richieste": 6
+    },
+    {
+      "data": "2026-06-11",
+      "richieste": 5
+    },
+    {
+      "data": "2026-06-12",
+      "richieste": 6
+    },
+    {
+      "data": "2026-06-13",
+      "richieste": 5
+    },
+    {
+      "data": "2026-06-14",
+      "richieste": 4
+    },
+    {
+      "data": "2026-06-15",
+      "richieste": 5
+    },
+    {
+      "data": "2026-06-16",
+      "richieste": 5
+    },
+    {
+      "data": "2026-06-17",
+      "richieste": 8
+    },
+    {
+      "data": "2026-06-18",
+      "richieste": 9
+    },
+    {
+      "data": "2026-06-19",
+      "richieste": 10
+    },
+    {
+      "data": "2026-06-20",
+      "richieste": 7
+    },
+    {
+      "data": "2026-06-21",
+      "richieste": 1
+    },
+    {
+      "data": "2026-06-22",
+      "richieste": 7
+    },
+    {
+      "data": "2026-06-23",
+      "richieste": 7
+    },
+    {
+      "data": "2026-06-24",
+      "richieste": 5
+    },
+    {
+      "data": "2026-06-25",
+      "richieste": 4
+    },
+    {
+      "data": "2026-06-26",
+      "richieste": 6
+    },
+    {
+      "data": "2026-06-27",
+      "richieste": 3
+    },
+    {
+      "data": "2026-06-28",
+      "richieste": 6
+    },
+    {
+      "data": "2026-06-29",
+      "richieste": 9
+    },
+    {
+      "data": "2026-06-30",
+      "richieste": 1
+    },
+    {
+      "data": "2026-07-01",
+      "richieste": 11
+    },
+    {
+      "data": "2026-07-02",
+      "richieste": 7
+    },
+    {
+      "data": "2026-07-03",
+      "richieste": 6
+    },
+    {
+      "data": "2026-07-04",
+      "richieste": 1
+    },
+    {
+      "data": "2026-07-05",
+      "richieste": 5
+    },
+    {
+      "data": "2026-07-06",
+      "richieste": 8
+    },
+    {
+      "data": "2026-07-07",
+      "richieste": 10
+    },
+    {
+      "data": "2026-07-08",
+      "richieste": 6
+    },
+    {
+      "data": "2026-07-09",
+      "richieste": 8
+    },
+    {
+      "data": "2026-07-10",
+      "richieste": 11
+    },
+    {
+      "data": "2026-07-11",
+      "richieste": 5
+    },
+    {
+      "data": "2026-07-12",
+      "richieste": 7
+    },
+    {
+      "data": "2026-07-13",
+      "richieste": 8
+    },
+    {
+      "data": "2026-07-14",
+      "richieste": 4
+    },
+    {
+      "data": "2026-07-15",
+      "richieste": 7
+    },
+    {
+      "data": "2026-07-16",
+      "richieste": 3
+    },
+    {
+      "data": "2026-07-17",
+      "richieste": 9
+    },
+    {
+      "data": "2026-07-18",
+      "richieste": 6
+    },
+    {
+      "data": "2026-07-19",
+      "richieste": 3
+    },
+    {
+      "data": "2026-07-20",
+      "richieste": 8
+    },
+    {
+      "data": "2026-07-21",
+      "richieste": 8
+    },
+    {
+      "data": "2026-07-22",
+      "richieste": 2
+    },
+    {
+      "data": "2026-07-23",
+      "richieste": 4
+    },
+    {
+      "data": "2026-07-24",
+      "richieste": 10
+    },
+    {
+      "data": "2026-07-25",
+      "richieste": 2
+    },
+    {
+      "data": "2026-07-26",
+      "richieste": 4
+    },
+    {
+      "data": "2026-07-27",
+      "richieste": 13
+    },
+    {
+      "data": "2026-07-28",
+      "richieste": 11
+    },
+    {
+      "data": "2026-07-29",
+      "richieste": 5
+    },
+    {
+      "data": "2026-07-30",
+      "richieste": 4
+    },
+    {
+      "data": "2026-07-31",
+      "richieste": 9
+    },
+    {
+      "data": "2026-08-01",
+      "richieste": 1
+    },
+    {
+      "data": "2026-08-02",
+      "richieste": 7
+    },
+    {
+      "data": "2026-08-03",
+      "richieste": 11
+    },
+    {
+      "data": "2026-08-04",
+      "richieste": 5
+    },
+    {
+      "data": "2026-08-05",
+      "richieste": 7
+    },
+    {
+      "data": "2026-08-06",
+      "richieste": 13
+    },
+    {
+      "data": "2026-08-07",
+      "richieste": 8
+    },
+    {
+      "data": "2026-08-08",
+      "richieste": 7
+    },
+    {
+      "data": "2026-08-09",
+      "richieste": 6
+    },
+    {
+      "data": "2026-08-10",
+      "richieste": 8
+    },
+    {
+      "data": "2026-08-11",
+      "richieste": 10
+    },
+    {
+      "data": "2026-08-12",
+      "richieste": 12
+    },
+    {
+      "data": "2026-08-13",
+      "richieste": 3
+    },
+    {
+      "data": "2026-08-14",
+      "richieste": 2
+    },
+    {
+      "data": "2026-08-15",
+      "richieste": 7
+    },
+    {
+      "data": "2026-08-16",
+      "richieste": 4
+    },
+    {
+      "data": "2026-08-17",
+      "richieste": 6
+    },
+    {
+      "data": "2026-08-18",
+      "richieste": 8
+    },
+    {
+      "data": "2026-08-19",
+      "richieste": 4
+    },
+    {
+      "data": "2026-08-20",
+      "richieste": 11
+    },
+    {
+      "data": "2026-08-21",
+      "richieste": 7
+    },
+    {
+      "data": "2026-08-22",
+      "richieste": 2
+    },
+    {
+      "data": "2026-08-23",
+      "richieste": 5
+    },
+    {
+      "data": "2026-08-24",
+      "richieste": 13
+    },
+    {
+      "data": "2026-08-25",
+      "richieste": 9
+    },
+    {
+      "data": "2026-08-26",
+      "richieste": 11
+    },
+    {
+      "data": "2026-08-27",
+      "richieste": 5
+    },
+    {
+      "data": "2026-08-28",
+      "richieste": 7
+    },
+    {
+      "data": "2026-08-29",
+      "richieste": 1
+    },
+    {
+      "data": "2026-08-30",
+      "richieste": 6
+    },
+    {
+      "data": "2026-08-31",
+      "richieste": 7
+    }
+  ],
+  "top_fornitori": [
+    {
+      "id_fornitore": 166,
+      "nome_fornitore": "Fornitore_166",
+      "incassi_euro": 843.22
+    },
+    {
+      "id_fornitore": 86,
+      "nome_fornitore": "Fornitore_86",
+      "incassi_euro": 802.18
+    },
+    {
+      "id_fornitore": 123,
+      "nome_fornitore": "Fornitore_123",
+      "incassi_euro": 712.55
+    },
+    {
+      "id_fornitore": 125,
+      "nome_fornitore": "Fornitore_125",
+      "incassi_euro": 684.45
+    },
+    {
+      "id_fornitore": 163,
+      "nome_fornitore": "Fornitore_163",
+      "incassi_euro": 629.88
+    }
+  ],
+  "zone": [
+    {
+      "zona": "Torino",
+      "richieste": 150,
+      "incassi_euro": 14334.03
+    },
+    {
+      "zona": "Napoli",
+      "richieste": 131,
+      "incassi_euro": 10759.54
+    },
+    {
+      "zona": "Milano",
+      "richieste": 112,
+      "incassi_euro": 10421.49
+    },
+    {
+      "zona": "Bologna",
+      "richieste": 106,
+      "incassi_euro": 9554.16
+    },
+    {
+      "zona": "Roma",
+      "richieste": 101,
+      "incassi_euro": 8961.94
+    }
+  ],
+  "categorie": [
+    {
+      "categoria": "Supporto IT",
+      "richieste": 157,
+      "tempo_medio_min": 31.61
+    },
+    {
+      "categoria": "Pulizie",
+      "richieste": 155,
+      "tempo_medio_min": 62.33
+    },
+    {
+      "categoria": "Manutenzione",
+      "richieste": 150,
+      "tempo_medio_min": 47.2
+    },
+    {
+      "categoria": "Consegne",
+      "richieste": 138,
+      "tempo_medio_min": 25.59
+    }
+  ],
+  "stati": [
+    {
+      "stato": "Completato",
+      "richieste": 477
+    },
+    {
+      "stato": "Annullato",
+      "richieste": 62
+    },
+    {
+      "stato": "In ritardo",
+      "richieste": 61
+    }
+  ],
+  "orari": [
+    {
+      "ora": 8,
+      "richieste": 12
+    },
+    {
+      "ora": 9,
+      "richieste": 18
+    },
+    {
+      "ora": 10,
+      "richieste": 55
+    },
+    {
+      "ora": 11,
+      "richieste": 54
+    },
+    {
+      "ora": 12,
+      "richieste": 56
+    },
+    {
+      "ora": 13,
+      "richieste": 59
+    },
+    {
+      "ora": 14,
+      "richieste": 50
+    },
+    {
+      "ora": 15,
+      "richieste": 53
+    },
+    {
+      "ora": 16,
+      "richieste": 51
+    },
+    {
+      "ora": 17,
+      "richieste": 69
+    },
+    {
+      "ora": 18,
+      "richieste": 49
+    },
+    {
+      "ora": 19,
+      "richieste": 21
+    },
+    {
+      "ora": 20,
+      "richieste": 17
+    },
+    {
+      "ora": 21,
+      "richieste": 18
+    },
+    {
+      "ora": 22,
+      "richieste": 18
+    }
+  ]
+}

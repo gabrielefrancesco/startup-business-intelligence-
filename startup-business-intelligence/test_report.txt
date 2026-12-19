@@ -1,0 +1,11 @@
+test_csv_manomesso_rifiutato (__main__.TestProgetto.test_csv_manomesso_rifiutato) ... ok
+test_hash_csv (__main__.TestProgetto.test_hash_csv) ... ok
+test_kpi_e_filtri (__main__.TestProgetto.test_kpi_e_filtri) ... ok
+test_periodo_vuoto (__main__.TestProgetto.test_periodo_vuoto) ... ok
+test_schema_e_riconciliazione (__main__.TestProgetto.test_schema_e_riconciliazione) ... ok
+test_seed_e_record (__main__.TestProgetto.test_seed_e_record) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.078s
+
+OK

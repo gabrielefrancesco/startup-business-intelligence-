@@ -1,0 +1,4 @@
+OK dashboard = SQL: periodo completo
+OK dashboard = SQL: {'inizio': '2026-07-01', 'fine': '2026-07-31', 'zona': 'Roma', 'categoria': 'Pulizie'}
+OK dashboard = SQL: periodo completo
+OK reset, periodo non valido, HTML offline e nessun errore JavaScript.

@@ -1,0 +1,17 @@
+REPORT DI VALIDAZIONE ETL
+Seed: 7312026; periodo: 2026-06-01 – 2026-08-31
+OK dati/clienti.csv: 450 record; SHA-256 verificato.
+OK dati/fornitori.csv: 320 record; SHA-256 verificato.
+OK dati/operatori.csv: 340 record; SHA-256 verificato.
+OK dati/richieste.csv: 600 record; SHA-256 verificato.
+OK identificativi positivi e univoci; campi obbligatori valorizzati.
+OK tipi, date e domini normalizzati; tutte le richieste nel periodo.
+OK chiavi esterne, iscrizioni e coerenza territoriale/categoria.
+OK importi, durate e stato; annullate senza incasso né tempo osservato.
+OK dim_cliente: 450 righe caricate.
+OK dim_fornitore: 320 righe caricate.
+OK dim_operatore: 340 righe caricate.
+OK dim_tempo: 596 righe caricate.
+OK fact_richieste: 600 righe caricate.
+OK PRAGMA foreign_key_check; integrity_check; join e importi riconciliati.
+ESITO: SUPERATO
